@@ -38,6 +38,9 @@ window.CB = {
       { id: 21, n: 1, title: "Կրկնություն 1" }, { id: 22, n: 2, title: "Կրկնություն 2" }, { id: 23, n: 3, title: "Կրկնություն 3" }
     ] }] },
     js: { name: "JavaScript", short: "JS", groups: [
+      { title: "Սկսնակների համար", lessons: [
+        { id: 32, n: 1, title: "Prompt և Alert" }
+      ] },
       { title: "Բազա", lessons: [
         { id: 1, n: 1, title: "Բազա (1)" }, { id: 2, n: 2, title: "Բազա (2)" }, { id: 3, n: 3, title: "Բազա (3)" },
         { id: 4, n: 4, title: "If (1)" }, { id: 5, n: 5, title: "If (2)" }, { id: 6, n: 6, title: "If (3)" },
